@@ -10,7 +10,7 @@ lang: hy
 https://example.com:8041/chanson.mp3
 http://eu.stream4cast.com:8836/stream
 
-Որոշ ռադիոկայանների համար անհրաժեշտ է լրացնել նաև **Referer** դաշտը, որտեղ, որպես կանոն, պետք է նշել տվյալ ռադիոկայանի կայքի հասցեն։ Եթե ձեր հավելվածում Referer դաշտը բացակայում է, տեղադրեք հավելվածի վերջին տարբերակը (**5.6** կամ ավելի նոր)։
+Որոշ ռադիոկայանների համար անհրաժեշտ է լրացնել նաև **Referer** դաշտը, որտեղ, որպես կանոն, պետք է նշել տվյալ ռադիոկայանի կայքի հասցեն։ Եթե ձեր հավելվածում Referer դաշտը բացակայում է, տեղադրեք [հավելվածի վերջին տարբերակը](https://radio.armblog.net/ArmRadio.apk) (**5.6** կամ ավելի նոր)։
 
 *Ձեր կողմից ավելացված ռադիոկայանները հասանելի կլինեն միայն ձեր հավելվածում և չեն ցուցադրվի մյուս օգտատերերին։*
 
@@ -28,7 +28,7 @@ lang: ru
 https://example.com:8041/chanson.mp3
 http://eu.stream4cast.com:8836/stream
 
-Для некоторых радиостанций необходимо также заполнить поле **Referer** — как правило, в нём указывается адрес сайта соответствующей радиостанции. Если в вашем приложении отсутствует поле Referer, установите последнюю версию приложения (**5.6** или новее).
+Для некоторых радиостанций необходимо также заполнить поле **Referer** — как правило, в нём указывается адрес сайта соответствующей радиостанции. Если в вашем приложении отсутствует поле Referer, установите [последнюю версию приложения](https://radio.armblog.net/ArmRadio.apk) (**5.6** или новее).
 
 *Добавленные вами радиостанции будут доступны только в вашем приложении и не будут отображаться у других пользователей.*
 
@@ -46,7 +46,7 @@ In the window that opens, enter the station's stream URL. You can find it online
 https://example.com:8041/chanson.mp3
 http://eu.stream4cast.com:8836/stream
 
-Some stations also require a **Referer** value, which is usually the URL of the station's website. If you don't see the Referer field in your app, install the latest version (**5.6** or newer).
+Some stations also require a **Referer** value, which is usually the URL of the station's website. If you don't see the Referer field in your app, install [the latest version](https://radio.armblog.net/ArmRadio.apk) (**5.6** or newer).
 
 *Stations you add will only be available in your app and will not be visible to other users.*
 
