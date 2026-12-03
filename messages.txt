@@ -1,1 +1,53 @@
+id: 2026-12-03-stations-removed-hy
+title: Ավրորա և Kiss FM ռադիոկայանների մասին
+lang: hy
 
+Ռադիոհեռարձակողի պահանջով **«Ռադիո Ավրորա»** և **Kiss FM** ռադիոկայաններն այլևս հասանելի չեն ArmRadio հավելվածում։
+
+Այնուամենայնիվ, ArmRadio հավելվածում կարող եք ինքնուրույն ավելացնել բացակայող կամ չաշխատող ռադիոկայանները՝ սեղմելով **«Ավելացնել ռադիոկայան» (+)** կոճակը։
+
+Բացված պատուհանում լրացրեք ռադիոկայանի հեռարձակման հղումը, որը կարող եք գտնել ինտերնետում, հիմնականում՝ տվյալ ռադիոկայանի պաշտոնական կայքում։ Օրինակ՝
+https://example.com:8041/chanson.mp3
+http://eu.stream4cast.com:8836/stream
+
+Որոշ ռադիոկայանների համար անհրաժեշտ է լրացնել նաև **Referer** դաշտը, որտեղ, որպես կանոն, պետք է նշել տվյալ ռադիոկայանի կայքի հասցեն։ Եթե ձեր հավելվածում Referer դաշտը բացակայում է, տեղադրեք հավելվածի վերջին տարբերակը (**5.6** կամ ավելի նոր)։
+
+*Ձեր կողմից ավելացված ռադիոկայանները հասանելի կլինեն միայն ձեր հավելվածում և չեն ցուցադրվի մյուս օգտատերերին։*
+
+Հարցերի դեպքում կարող եք այցելել [radio.armblog.net](https://radio.armblog.net) կայք և գրել հետադարձ կապի միջոցով կամ նամակ ուղարկել անմիջապես [armen.mkrtchyan@gmail.com](mailto:armen.mkrtchyan@gmail.com) հասցեին։
+====
+id: 2026-12-03-stations-removed-ru
+title: О радиостанциях Aurora и Kiss FM
+lang: ru
+
+По требованию радиовещателя радиостанции **Radio Aurora** и **Kiss FM** больше недоступны в приложении ArmRadio.
+
+Тем не менее, вы можете самостоятельно добавить отсутствующие или неработающие радиостанции в приложение ArmRadio, нажав кнопку **«Добавить радиостанцию» (+)**.
+
+В открывшемся окне укажите ссылку на поток радиостанции. Её можно найти в интернете, как правило, на официальном сайте радиостанции. Например:
+https://example.com:8041/chanson.mp3
+http://eu.stream4cast.com:8836/stream
+
+Для некоторых радиостанций необходимо также заполнить поле **Referer** — как правило, в нём указывается адрес сайта соответствующей радиостанции. Если в вашем приложении отсутствует поле Referer, установите последнюю версию приложения (**5.6** или новее).
+
+*Добавленные вами радиостанции будут доступны только в вашем приложении и не будут отображаться у других пользователей.*
+
+Если у вас возникнут вопросы, посетите сайт [radio.armblog.net](https://radio.armblog.net) и напишите через форму обратной связи или отправьте письмо напрямую на [armen.mkrtchyan@gmail.com](mailto:armen.mkrtchyan@gmail.com).
+====
+id: 2026-12-03-stations-removed-en
+title: About Aurora and Kiss FM stations
+lang: en
+
+At the broadcaster's request, **Radio Aurora** and **Kiss FM** are no longer available in the ArmRadio app.
+
+However, you can manually add missing or non-working stations to the ArmRadio app by tapping the **"Add station" (+)** button.
+
+In the window that opens, enter the station's stream URL. You can find it online, usually on the station's official website. For example:
+https://example.com:8041/chanson.mp3
+http://eu.stream4cast.com:8836/stream
+
+Some stations also require a **Referer** value, which is usually the URL of the station's website. If you don't see the Referer field in your app, install the latest version (**5.6** or newer).
+
+*Stations you add will only be available in your app and will not be visible to other users.*
+
+If you have any questions, visit [radio.armblog.net](https://radio.armblog.net) and use the feedback form, or email [armen.mkrtchyan@gmail.com](mailto:armen.mkrtchyan@gmail.com).
